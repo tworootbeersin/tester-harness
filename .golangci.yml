@@ -1,0 +1,22 @@
+# golangci-lint v2 schema. The image is pinned in .gitlab-ci.yml
+# (golangci/golangci-lint:v2.13.2, built with go1.27.0 — must be >= go.mod's
+# `go` directive, so a go.mod bump requires bumping that pin in the same MR).
+#
+# Minimal START-GREEN set: only
+# checks verified green on this tree. `go vet ./...` passes clean and the tree
+# is gofmt-clean (dirs cmd internal seam). Ratchet additional linters later, one
+# per dedicated MR (errcheck / staticcheck / unused / ineffassign), never folded
+# into a feature or test MR.
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - govet
+
+formatters:
+  enable:
+    - gofmt
+
+run:
+  timeout: 5m

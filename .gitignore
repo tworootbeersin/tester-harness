@@ -1,0 +1,27 @@
+# Binaries & build artifacts
+/harness
+/harness-stdio
+/harness-signoff
+*.exe
+tmp/
+/data/
+
+# Local config & logs
+.env
+*.log
+config.yaml.backup
+/config.yaml
+/config.local.yaml
+
+# Test / coverage / build artifacts (produced by CI)
+/report.xml
+/report-windows.xml
+/coverage.out
+/coverage.filtered.out
+/coverage.xml
+/govulncheck-report.txt
+/dist/
+
+/roles/README.md
+/skills/README.md
+/grpc-probe

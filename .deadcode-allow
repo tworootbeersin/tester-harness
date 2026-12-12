@@ -1,0 +1,18 @@
+# Functions the binaries do not reach yet, kept on purpose.
+# One per line: <package path>.<function>, then the reason.
+
+# Recording a signed client authorization has no entry point yet.
+
+# Ranked exploit candidates have no tool yet.
+
+# The priority engine's read and introspection API. finding_priority is its
+# first production consumer and wires Decide/Assess; the report, triage and
+# policy-introspection surfaces that read the rest land in v0.6 (#141).
+tester-harness/internal/cvss.Vector.String                               canonical CVSS vector rendering not wired yet
+tester-harness/internal/priority.Default                                 built-in policy accessor not wired yet
+tester-harness/internal/priority.Policy.ID                               policy id accessor not wired yet
+tester-harness/internal/priority.Policy.Digest                           policy digest accessor not wired yet
+
+# Co-signing one statement by several operators lands with multi-party
+# approval (#130).
+tester-harness/internal/attest.AddSignature                              multi-party co-signing lands with #130
